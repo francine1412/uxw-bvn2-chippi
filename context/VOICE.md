@@ -21,7 +21,14 @@
 
 ## Quy tắc thành phần
 
-- **Title:** ≤ 40 ký tự, không dấu chấm than.
+- **Title:** ≤ 40 ký tự, không dấu chấm than. Nói điều người dùng **làm được** hoặc điều kiện để làm, không chỉ nói điều bị chặn.
+  - Tệ: "Đơn này không tự huỷ được" → Tốt: "Huỷ đơn cần Chippi duyệt"
+- **Body popup:** tối đa 3 câu, mỗi câu 1 ý. Không lặp lại ý đã có ở title. Bỏ câu giải thích nội bộ người dùng không cần để quyết định.
+  - Tệ: "Quán đã nhận đơn, nên bạn cần gửi yêu cầu huỷ qua mục Hỗ trợ. Chippi có thể từ chối yêu cầu này. Nếu được duyệt, bạn mất toàn bộ tiền món, được hoàn phí giao hàng và không được trả lại voucher." → Tốt: "Tài xế đã nhận đơn nên bạn chỉ gửi được yêu cầu huỷ qua Hỗ trợ. Nếu được duyệt, bạn chỉ được hoàn phí giao hàng. Voucher đã dùng không được trả lại."
+- **Hậu quả về tiền:** nói phần người dùng **nhận lại**, không nói phần bị mất. Câu "được duyệt nhưng mất tiền" nghe mâu thuẫn.
+  - Tệ: "Nếu được duyệt, bạn mất toàn bộ tiền món, được hoàn phí giao hàng." → Tốt: "Nếu được duyệt, bạn chỉ được hoàn phí giao hàng."
+- **Gọi tên trạng thái:** dùng sự kiện người dùng đang thấy trên màn hình theo dõi đơn (tài xế đã nhận đơn, tài xế đã lấy món), không dùng tên trạng thái nội bộ trong rule.
+  - Tệ (khi màn hình báo tài xế đã nhận): "Quán đã nhận đơn nên…" → Tốt: "Tài xế đã nhận đơn nên…"
 - **Nút:** động từ cụ thể, ≤ 16 ký tự. Không dùng "OK", "Đồng ý", "Huỷ", "Xác nhận".
 - **Popup 2 lựa chọn:** mỗi nút nói rõ hậu quả. Không dùng cặp Có/Không.
 - **Thông báo lỗi:** nói chuyện gì xảy ra + việc người dùng làm được ngay.

@@ -10,6 +10,20 @@
 | Quán đã nhận, tài xế chưa lấy món | **Không** tự huỷ được. Chỉ gửi yêu cầu qua mục Hỗ trợ; Chippi có thể từ chối | Nếu được duyệt: mất 100% tiền món, hoàn phí giao hàng | Theo mục 2 |
 | Tài xế đã lấy món | **Không** huỷ được, kể cả qua Hỗ trợ | — | — |
 
+**Map sự kiện người dùng thấy → dòng rule:** trạng thái chia theo quán, nhưng màn hình theo dõi đơn hiện theo tài xế.
+
+| Người dùng thấy | Áp dòng |
+|---|---|
+| Đang chờ quán nhận | Quán chưa nhận đơn |
+| Quán đang chuẩn bị / Tài xế đã nhận đơn | Quán đã nhận, tài xế chưa lấy món |
+| Tài xế đã lấy món / đang giao | Tài xế đã lấy món |
+
+Tài xế nhận đơn luôn sau khi quán nhận. Copy gọi tên sự kiện người dùng thấy (xem VOICE.md, "Gọi tên trạng thái").
+- Tệ: coi "tài xế đã nhận đơn" là trạng thái riêng, hoặc viết "Quán đã nhận đơn" khi màn hình đang báo tài xế → Tốt: áp dòng giữa, viết "Tài xế đã nhận đơn nên bạn chỉ gửi được yêu cầu huỷ qua Hỗ trợ."
+
+**"Mất 100% tiền món" nghĩa là:** duyệt yêu cầu huỷ chỉ hoàn phí giao hàng; tiền món không hoàn vì quán đã nhận đơn. Voucher không trả lại (mục 4). Chippi Xu đã dùng được trả lại (mục 3).
+- Tệ: "Nếu được duyệt, bạn mất toàn bộ tiền món, được hoàn phí giao hàng." → Tốt: "Nếu được duyệt, bạn chỉ được hoàn phí giao hàng."
+
 ## 2. Hoàn tiền
 
 - Áp dụng cho đơn trả trước (thẻ, ví điện tử). Đơn tiền mặt không phát sinh hoàn tiền.
